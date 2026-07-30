@@ -8,7 +8,11 @@ Materia: Desarrollo de Software (DDS)
 
 ## Descripción General
 
-Sistema web de gestión de libros desarrollado como ejercitación práctica integral. Permite realizar todas las operaciones CRUD (Crear, Leer, Actualizar, Eliminar) sobre un catálogo de libros, con una interfaz construida en React que se comunica con una API RESTful Node.js a través de Axios.
+Este proyecto nació como una ejercitación práctica integral de la materia Desarrollo de Software en la UTN Facultad Regional Córdoba. La idea era simple: construir un sistema real, de punta a punta, que permitiera gestionar un catálogo de libros.
+
+Del lado del frontend trabajé con React, aplicando componentes funcionales, hooks (useState, useEffect) y comunicación HTTP con Axios. Del lado del servidor armé una API RESTful con Node.js, Express y Sequelize usando SQLite como base de datos.
+
+El resultado es una aplicación que permite listar, buscar, agregar, editar y eliminar libros, con una interfaz limpia usando Bootstrap 5 y una arquitectura clara separada en capas. Más que el producto final, lo valioso del proceso fue entender cómo se conectan todas las piezas de una aplicación fullstack moderna.
 
 El usuario puede:
 - Ver el listado completo de libros al cargar la aplicación.
