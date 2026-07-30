@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Base de datos SQLite (se genera automáticamente)
+*.sqlite
+*.db
+
+# Variables de entorno
+.env
+.env.local
+
+# Build del frontend
+dist/
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+{
+  "name": "backend-gestion-libros",
+  "version": "1.0.0",
+  "description": "API RESTful para el sistema de gestión de libros - DDS UTN FRC",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
